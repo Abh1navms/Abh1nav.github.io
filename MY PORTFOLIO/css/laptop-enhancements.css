@@ -1,0 +1,44 @@
+/* Laptop/Desktop specific improvements */
+@media(min-width:1024px) {
+    .section {
+        padding: 6rem 0;
+    }
+
+    .about-text {
+        font-size: 1.15rem;
+        line-height: 1.9;
+    }
+
+    .nav-links {
+        gap: 2.5rem;
+    }
+
+    .project-card {
+        padding: 2.5rem;
+    }
+
+    .skill-item {
+        padding: 2.5rem;
+    }
+
+    .hero-tagline {
+        font-size: 1.25rem;
+    }
+}
+
+/* Extra large screens */
+@media(min-width:1600px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2.5rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+    }
+}
